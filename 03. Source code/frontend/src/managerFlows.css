@@ -216,7 +216,9 @@
 .thao-sender-shell .next-title p { margin-top: 8px; }
 .thao-sender-form > .next-card { padding: 15px 23px 27px; border-radius: 12px; }
 .thao-detail-actions { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 16px; margin-top: 24px; }
-.thao-detail-actions > .next-connection-settings { margin: 0; }
+.thao-detail-actions > .next-connection-settings { margin: 0; padding: 0; border: 0; }
+.thao-detail-actions .next-connection-settings > summary.next-button { display: inline-flex; align-items: center; justify-content: center; min-width: 300px; list-style: none; color: #edf5ff; }
+.thao-detail-actions .next-connection-settings > summary.next-button::-webkit-details-marker { display: none; }
 .thao-sender-delete { margin-top: 162px; padding: 24px; min-height: 460px; }
 .thao-sender-delete h2 { margin: 0; }
 .thao-sender-delete > h2 + p { margin: 16px 0 0; min-height: 48px; color: #edf5ff; }
